@@ -1,0 +1,70 @@
+
+/* ==========================================
+   1. LAYOUT & GENERAL TWEAKS
+   ========================================== */
+body {
+    background-color: #f4f6f9; 
+}
+
+.card {
+    border: none;
+    border-radius: 10px; 
+}
+
+.table th {
+    font-weight: 600;
+    color: #495057;
+    background-color: #f8fafc;
+}
+
+/* ==========================================
+   2. UI ENHANCEMENTS & HOVER EFFECTS (10 Marks)
+   ========================================== */
+.task-row {
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.task-row:hover {
+    background-color: #f1f5f9 !important;
+    transform: scale(1.005); 
+}
+
+.btn {
+    transition: all 0.2s ease;
+}
+
+.loading-placeholder {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+/* ==========================================
+   3. CUSTOM PRIORITY BADGES & COLORS (10 Marks)
+   ========================================== */
+.badge-priority-high {
+    background-color: #fee2e2 !important;
+    color: #991b1b !important;
+    border: 1px solid #fca5a5;
+}
+
+.badge-priority-medium {
+    background-color: #fef3c7 !important;
+    color: #92400e !important;
+    border: 1px solid #fcd34d;
+}
+
+.badge-priority-low {
+    background-color: #f1f5f9 !important;
+    color: #334155 !important;
+    border: 1px solid #cbd5e1;
+}
+
+.status-pending {
+    background-color: #e0f2fe !important;
+    color: #0369a1 !important;
+}
+
+.status-completed {
+    background-color: #dcfce7 !important;
+    color: #166534 !important;
+}
